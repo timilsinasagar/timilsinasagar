@@ -1,99 +1,188 @@
-<h1 align="center">Hi 👋, I'm <strong>Sagar Timilsina</strong></h1>
+```markdown
+<h1 align="center">Hi 👋, I'm Sagar Timilsina</h1>
 
 <h3 align="center">
-Laravel Developer | Project Manager | Senior Full Stack Web Developer @ XAV Technology<br>
-<em>"Code with purpose, build with passion"</em>
+Senior Full Stack Web Developer • Laravel Developer • Project Manager
 </h3>
 
-<hr>
+<p align="center">
+Building secure, scalable and modern web applications with Laravel, PHP and JavaScript.
+</p>
 
-<h2>🚀 About Me</h2>
-<ul>
-  <li>🔭 Currently working on a <strong>Learning Management System (LMS)</strong> featuring dynamic content management, multiple user roles, real-time progress tracking, and secure resource handling.</li>
-  <li>🌱 Learning the <strong>MERN Stack</strong> while deepening expertise in <strong>Laravel</strong> and <strong>API security</strong> to build robust, secure web applications.</li>
-  <li>🧠 Passionately focused on <strong>Full-Stack Web Development</strong>, with an emphasis on creating <strong>secure, scalable, and user-friendly educational platforms</strong>.</li>
-  <li>📫 How to reach me: <code>timilisinasagar04@gmail.com</code></li>
-  <li>🎧 Into instrumental music, motivational podcasts, swimming & travelling.</li>
-</ul>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Senior+Full+Stack+Web+Developer;Laravel+Developer;Project+Manager;Learning+MERN+Stack;Building+Modern+Web+Applications;Code+with+Purpose+Build+with+Passion" />
+</p>
 
-<hr>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=timilsinasagar&label=Profile+Views&color=0e75b6&style=flat" />
+<img src="https://img.shields.io/github/followers/timilsinasagar?label=Followers&style=social" />
+<img src="https://img.shields.io/github/stars/timilsinasagar?affiliations=OWNER&style=social" />
+</p>
 
-<h2>🛠️ Tech Stack & Tools</h2>
+---
 
-<h3>Languages & Frameworks</h3>
+# 🚀 About Me
+
+- 🔭 Currently building a **Learning Management System (LMS)** with dynamic course management, multiple user roles, quizzes, progress tracking and secure APIs.
+
+- 🌱 Currently learning **MERN Stack**, **React**, **Node.js**, **Express.js** and advanced **API Security**.
+
+- 💼 Senior Full Stack Web Developer at **XAV Technology**
+
+- 💻 Passionate about **Laravel**, **PHP**, **JavaScript**, **Web Security**, and **Scalable System Architecture**
+
+- 🎯 Goal: Become an expert **Full Stack Engineer**
+
+- 📫 Email:
+**timilisinasagar04@gmail.com**
+
+- 🌐 Website:
+**https://sagartimilsina.com.np**
+
+- ⚡ Fun Fact:
+I love instrumental music, swimming, travelling and exploring new technologies.
+
+---
+
+# 💻 Tech Stack
+
+### Languages
+
 <p>
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />&nbsp;
-  <img src="https://img.shields.io/badge/-Bootstrap%205-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-AJAX-005A9C?style=flat-square&logo=ajax&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />&nbsp;
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql" />
 </p>
 
-<h3>Tools & Platforms</h3>
+### Frameworks & Libraries
+
 <p>
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />&nbsp;
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,express,bootstrap,jquery" />
 </p>
 
-<hr>
+### Tools
 
-<h2>📈 GitHub Stats</h2>
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=timilsinasagar&show_icons=true&theme=react&count_private=true&hide_border=true" alt="Sagar's GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=timilsinasagar&layout=compact&theme=react&hide_border=true" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<hr>
-
-<h2>🔥 GitHub Streaks</h2>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=timilsinasagar&theme=react&hide_border=true&fire=DD2727&ring=DD2727" alt="GitHub Streak" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,npm" />
 </p>
 
-<hr>
+---
 
-<h2>📅 GitHub Activity Graph</h2>
-<p align="center">
-  <a href="https://github.com/timilsinasagar">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=timilsinasagar&bg_color=0d1117&color=00ffe1&line=00ffe1&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
-  </a>
-</p>
-
-<hr>
-
-<h2>📫 Connect with Me</h2>
-<p align="center">
-  <a href="https://www.facebook.com/sagar.timilsina.923/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://github.com/timilsinasagar" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sagar-timilsina-bb0570234/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://www.instagram.com/thesagartimilsina/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
+# 📊 GitHub Statistics
 
 <p align="center">
-  🌐 <a href="https://sagartimilsina.com.np" target="_blank">Website</a>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=timilsinasagar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=timilsinasagar&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-<hr>
+---
+
+# 🔥 GitHub Streak
 
 <p align="center">
-  <em>Senior Full Stack Web Developer @ XAV Technology<br>
-  “Code with purpose, build with passion.”</em><br><br>
-  <i>“Turning ideas into scalable digital experiences.”</i><br>
-  💻 Made with ❤️ by <strong>Sagar Timilsina</strong>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=timilsinasagar&theme=tokyonight&hide_border=true"/>
+
 </p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=timilsinasagar&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=timilsinasagar&theme=algolia&no-frame=true&row=1&column=7"/>
+
+</p>
+
+---
+
+# 📌 Featured Projects
+
+### 🎓 Learning Management System (LMS)
+
+✔ Course Management
+
+✔ Quiz & Mock Tests
+
+✔ Role Based Authentication
+
+✔ Payment Integration
+
+✔ Progress Tracking
+
+✔ Secure API
+
+---
+
+### ⚽ Futsal Booking System
+
+✔ Online Booking
+
+✔ eSewa Payment
+
+✔ Venue Management
+
+✔ Admin Dashboard
+
+✔ Analytics
+
+---
+
+### 📅 Nepali Date Package
+
+✔ BS ↔ AD Converter
+
+✔ Nepali Calendar
+
+✔ Unicode Support
+
+✔ Laravel Package
+
+---
+
+# 🌐 Connect with Me
+
+<p align="center">
+
+<a href="https://github.com/timilsinasagar">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sagar-timilsina-bb0570234/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://www.facebook.com/sagar.timilsina.923/">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/thesagartimilsina/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### 💙 Code with Purpose • Build with Passion
+
+*"Turning ideas into scalable digital experiences."*
+
+⭐ If you like my work, consider following me on GitHub.
+
+</p>
+```
