@@ -37,7 +37,7 @@ Building secure, scalable and modern web applications with Laravel, PHP and Java
 **timilisinasagar04@gmail.com**
 
 - 🌐 Website:
-**https://sagartimilsina.com.np**
+**https://sagartimilsina.com**
 
 - ⚡ Fun Fact:
 I love instrumental music, swimming, travelling and exploring new technologies.
@@ -123,20 +123,6 @@ I love instrumental music, swimming, travelling and exploring new technologies.
 ✔ Progress Tracking
 
 ✔ Secure API
-
----
-
-### ⚽ Futsal Booking System
-
-✔ Online Booking
-
-✔ eSewa Payment
-
-✔ Venue Management
-
-✔ Admin Dashboard
-
-✔ Analytics
 
 ---
 
