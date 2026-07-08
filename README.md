@@ -1,4 +1,4 @@
-```markdown
+
 <h1 align="center">Hi 👋, I'm Sagar Timilsina</h1>
 
 <h3 align="center">
@@ -185,4 +185,3 @@ I love instrumental music, swimming, travelling and exploring new technologies.
 ⭐ If you like my work, consider following me on GitHub.
 
 </p>
-```
